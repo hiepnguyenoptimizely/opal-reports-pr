@@ -1,0 +1,85 @@
+<style>
+  .tooltip-container {
+    position: relative;
+    display: inline-block;
+  }
+  .tooltip-text {
+    visibility: hidden;
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 6px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    opacity: 0;
+    transition: opacity 0.2s;
+    font-size: 14px;
+  }
+  .tooltip-text::after {
+    content: '';
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #1f2937 transparent transparent transparent;
+  }
+  .tooltip-container:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+  }
+</style>
+<div class="max-w-6xl mx-auto mt-8">
+  <div class="bg-white border border-gray-200 rounded-lg overflow-hidden shadow-sm">
+    <table class="w-full">
+      <thead>
+        <tr class="bg-gray-800">
+          <th class="px-4 py-3 text-left text-white font-semibold">Page</th>
+          <th class="px-4 py-3 text-center text-white font-semibold">Impressions</th>
+          <th class="px-4 py-3 text-center text-white font-semibold">Clicks</th>
+          <th class="px-4 py-3 text-center text-white font-semibold">Rec Units</th>
+          <th class="px-4 py-3 text-center text-white font-semibold">Recs Revenue</th>
+          <th class="px-4 py-3 text-center text-white font-semibold">CTR</th>
+          <th class="px-4 py-3 text-center text-white font-semibold">CTP</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="border-b border-gray-200 hover:bg-gray-50">
+          <td class="px-4 py-3 text-gray-800 text-start">Product Detail</td>
+          <td class="px-4 py-3 text-center text-gray-600">
+            <span class="tooltip-container cursor-help">
+              85.34K
+              <span class="tooltip-text">85,340</span>
+            </span>
+          </td>
+          <td class="px-4 py-3 text-center text-gray-600">
+            <span class="tooltip-container cursor-help">
+              8.05K
+              <span class="tooltip-text">8,045</span>
+            </span>
+          </td>
+          <td class="px-4 py-3 text-center text-gray-600">
+            <span class="tooltip-container cursor-help">
+              5.62K
+              <span class="tooltip-text">5,623</span>
+            </span>
+          </td>
+          <td class="px-4 py-3 text-center text-gray-600">
+            <span class="tooltip-container cursor-help">
+              $32.45K
+              <span class="tooltip-text">$32,450</span>
+            </span>
+          </td>
+          <td class="px-4 py-3 text-center text-gray-600">9.43%</td>
+          <td class="px-4 py-3 text-center text-gray-600">2.65%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
